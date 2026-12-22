@@ -1,34 +1,35 @@
-# Python
-__pycache__/
-*.py[cod]
-*.pyo
-*.pyd
+# Local Python environments and caches
+**/.venv/
+**/.venv-*/
+**/venv/
+**/venv*/
+**/__pycache__/
+**/*.py[cod]
+**/*.pyo
+**/*.pyd
+.uv-cache/
 
-# Virtual Environment
-venv/
-.venv/
-env/
+# Local databases, uploads, and vector indexes contain user data
+*.db
+*.sqlite
+*.sqlite3
+/uploads/
+/backend/uploads/
+/backend/vector_db/
+/database/*.json
 
-# Environment Variables
+# Frontend dependencies and build output
+/frontend/node_modules/
+/frontend/dist/
+
+# Local settings and logs
 .env
-
-# Uploaded Files
-uploads/
-
-# Vector Database
-vector_db/
-
-# Progress Database
-database/*.json
-
-# IDE
-.vscode/
-.idea/
-
-# Logs
-*.log
+.env.*
+!.env.example
 logs/
 
-# OS Files
+# IDE and operating system files
+.vscode/
+.idea/
 .DS_Store
 Thumbs.db
