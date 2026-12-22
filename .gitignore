@@ -2,9 +2,11 @@
 **/.venv/
 **/.venv-*/
 **/venv/
-**/venv-*/
+**/venv*/
 **/__pycache__/
 **/*.py[cod]
+**/*.pyo
+**/*.pyd
 .uv-cache/
 
 # Local databases, uploads, and vector indexes contain user data
@@ -14,6 +16,7 @@
 /uploads/
 /backend/uploads/
 /backend/vector_db/
+/database/*.json
 
 # Frontend dependencies and build output
 /frontend/node_modules/
@@ -23,11 +26,10 @@
 .env
 .env.*
 !.env.example
-*.log
 logs/
-env/
+
+# IDE and operating system files
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
-database/*.json
