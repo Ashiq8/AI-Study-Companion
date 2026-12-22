@@ -1,0 +1,33 @@
+# Local Python environments and caches
+**/.venv/
+**/.venv-*/
+**/venv/
+**/venv-*/
+**/__pycache__/
+**/*.py[cod]
+.uv-cache/
+
+# Local databases, uploads, and vector indexes contain user data
+*.db
+*.sqlite
+*.sqlite3
+/uploads/
+/backend/uploads/
+/backend/vector_db/
+
+# Frontend dependencies and build output
+/frontend/node_modules/
+/frontend/dist/
+
+# Local settings and logs
+.env
+.env.*
+!.env.example
+*.log
+logs/
+env/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+database/*.json
